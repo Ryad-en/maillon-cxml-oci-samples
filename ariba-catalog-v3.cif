@@ -1,0 +1,16 @@
+CIF_I_V3.0
+LOADMODE: F
+CODEFORMAT: UNSPSC
+CURRENCY: EUR
+CHARSET: UTF-8
+SUPPLIERID_DOMAIN: NetworkId
+ITEMCOUNT: 5
+TIMESTAMP: 2026-11-27 10:30:00
+FIELDNAMES: Supplier ID,Supplier Part ID,Manufacturer Part ID,Item Description,SPSC Code,Unit Price,Unit of Measure,Lead Time,Manufacturer Name,Supplier URL,Manufacturer URL,Market Price,Short Name,Language,Currency
+DATA
+AN01000123456,EPI-GANT-09,EPI-GANT-09,Cut-resistant nitrile work gloves level D size 9,46181504,14.50,PR,2,Maillon Demo Supplier,,,,Cut-resistant nitrile gloves L9,en_US,EUR
+AN01000123456,CASQ-CH-BL,CASQ-CH-BL,Vented construction safety helmet white EN397,46181704,22.00,EA,3,Maillon Demo Supplier,,,,Vented safety helmet EN397,en_US,EUR
+AN01000123456,EMB-CART-40,EMB-CART-40,Double-wall corrugated shipping carton 400x300x300,24112501,2.45,EA,2,Maillon Demo Supplier,,,,Corrugated carton 400x300x300,en_US,EUR
+AN01000123456,ADH-PP-50,ADH-PP-50,Polypropylene packing tape 50mm x 66m,31201517,3.40,RO,1,Maillon Demo Supplier,,,,Packing tape 50mm x 66m,en_US,EUR
+AN01000123456,VIS-M8-INOX,VIS-M8-INOX,Stainless steel hex screws A2 M8x40 (box 100),31161504,19.20,BX,2,Maillon Demo Supplier,,,,Hex screws A2 M8x40 box 100,en_US,EUR
+ENDOFDATA

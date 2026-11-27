@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE cXML SYSTEM "http://xml.cxml.org/schemas/cXML/1.2.014/cXML.dtd">
+<cXML payloadID="PO-2026-8841@coupa.example" timestamp="2026-11-27T11:05:00+01:00">
+  <Header>
+    <From>
+      <Credential domain="NetworkID">
+        <Identity>BUYER-COUPA-01</Identity>
+      </Credential>
+    </From>
+    <To>
+      <Credential domain="DUNS">
+        <Identity>275123456</Identity>
+      </Credential>
+    </To>
+    <Sender>
+      <Credential domain="NetworkID">
+        <Identity>BUYER-COUPA-01</Identity>
+        <SharedSecret>DEMO-PO-SECRET-ONLY</SharedSecret>
+      </Credential>
+      <UserAgent>Coupa Procurement</UserAgent>
+    </Sender>
+  </Header>
+  <Request>
+    <OrderRequest>
+      <OrderRequestHeader orderID="PO-2026-004812" orderDate="2026-11-27T11:05:00+01:00" type="new">
+        <Total>
+          <Money currency="EUR">192.00</Money>
+        </Total>
+        <ShipTo>
+          <Address>
+            <Name xml:lang="en">Lyon North Industrial Plant</Name>
+            <PostalAddress>
+              <Street>14 Avenue de l'Industrie</Street>
+              <City>Lyon</City>
+              <PostalCode>69007</PostalCode>
+              <Country isoCountryCode="FR">France</Country>
+            </PostalAddress>
+          </Address>
+        </ShipTo>
+        <BillTo>
+          <Address>
+            <Name xml:lang="en">Accounts Payable</Name>
+          </Address>
+        </BillTo>
+      </OrderRequestHeader>
+      <ItemOut quantity="10" lineNumber="1">
+        <ItemID>
+          <SupplierPartID>GANT-NITR-L</SupplierPartID>
+        </ItemID>
+        <ItemDetail>
+          <UnitPrice>
+            <Money currency="EUR">19.20</Money>
+          </UnitPrice>
+          <Description xml:lang="en">Box of 100 nitrile protective gloves size L</Description>
+          <UnitOfMeasure>BX</UnitOfMeasure>
+          <Classification domain="UNSPSC">46181504</Classification>
+        </ItemDetail>
+      </ItemOut>
+    </OrderRequest>
+  </Request>
+</cXML>
